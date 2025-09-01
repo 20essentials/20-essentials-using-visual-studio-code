@@ -1,0 +1,333 @@
+---
+import { baseUrl } from '@/utils/functions';
+
+const arrayCards = [
+  {
+    title: 'Keyboard Shortcuts',
+    link: '/assets/keyboard-shortcuts-windows.pdf',
+    localImage: '/assets/shortcuts.avif',
+    id: '001'
+  },
+  {
+    title: 'Jonmircha Spanish Emmet Course',
+    link: 'https://www.youtube.com/watch?v=KpgVF0mXOUs&t=2h33m0s',
+    localImage: '/assets/emmet.avif',
+    id: '002'
+  },
+  {
+    title: 'Emmet Documentation',
+    link: 'https://docs.emmet.io/abbreviations/syntax/',
+    localImage: '/assets/emmet-documentation.avif',
+    id: '003'
+  },
+  {
+    title: 'VS Code doc',
+    link: 'https://code.visualstudio.com/docs',
+    localImage: '/assets/vs-code-doc.avif',
+    id: '004'
+  },
+  {
+    title: 'My Snippets for React',
+    link: '/assets/globalSnippets.code-snippets',
+    localImage: '/assets/snippets.avif',
+    id: '005'
+  },
+  {
+    title: 'Extensions that I use',
+    link: '/assets/my-extensions.avif',
+    localImage: '/assets/my-extensions.avif',
+    id: '006'
+  },
+  {
+    title: 'Settings.json',
+    link: '/assets/settings.json',
+    localImage: '/assets/settings.avif',
+    id: '007'
+  },
+  {
+    title: 'SoyDalto Course',
+    link: 'https://youtu.be/TbzrOz8HbFM',
+    localImage: '/assets/soy-dalto.avif',
+    id: '008'
+  },
+  {
+    title: 'Terminal Commands',
+    link: 'https://jonmircha.com/terminal',
+    localImage: '/assets/terminal.avif',
+    id: '009'
+  },
+  {
+    title: 'Trucazos de Midudev',
+    link: 'https://www.youtube.com/live/UdIcAdQtiws?si=WYnLi5UZerlDzrS3',
+    localImage: '/assets/midudev-live.avif',
+    id: '010'
+  },
+  {
+    title: 'Visual Studio Themes',
+    link: 'https://vscodethemes.com/',
+    localImage: '/assets/themes.avif',
+    id: '011'
+  },
+  {
+    title: 'Port Forwarding',
+    link: 'https://code.visualstudio.com/docs/debugtest/port-forwarding',
+    localImage: '/assets/port.avif',
+    id: '012'
+  },
+  {
+    title: 'Visual codebase maps',
+    link: 'https://marketplace.visualstudio.com/items?itemName=CodeViz.codeviz',
+    localImage: '/assets/codevitz.avif',
+    id: '013'
+  },
+  {
+    title: 'Symbols',
+    link: 'https://marketplace.visualstudio.com/items?itemName=miguelsolorio.symbols',
+    localImage: '/assets/symbols.avif',
+    id: '014'
+  },
+  {
+    title: 'Cut | Copy',
+    link: '/assets/cut-and-copy.mp4',
+    localImage: '/assets/cut-and-copy-poster.avif',
+    id: '015'
+  },
+  {
+    title: 'Click to Component',
+    link: '/assets/clicktocomponent.mp4',
+    localImage: '/assets/clicktocomponent-poster.avif',
+    id: '016'
+  },
+  {
+    title: 'Estructura de Carpetas',
+    link: '/assets/estructura-de-carpetas.mp4',
+    localImage: '/assets/architecture.avif',
+    id: '017'
+  },
+  {
+    title: 'PostgreSql Extension',
+    link: 'https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql',
+    localImage: '/assets/postgre.avif',
+    id: '018'
+  },
+  {
+    title: 'Autocompletado',
+    link: '/assets/autocompletado.mp4',
+    localImage: '/assets/autocompletado-poster.avif',
+    id: '019'
+  },
+  {
+    title: 'Timeline',
+    link: '/assets/timeline.mp4',
+    localImage: '/assets/timeline-poster.avif',
+    id: '020'
+  }
+];
+---
+
+<section class='am-section'>
+  {
+    arrayCards.map(({ localImage, title, link }, i) => {
+      return (
+        <article>
+          <img src={baseUrl(localImage)} alt={title} />
+          <a href={baseUrl(link)}>
+            <span>#{i + 1}</span>
+            <span aria-hidden='true'>{title}</span>
+          </a>
+        </article>
+      );
+    })
+  }
+
+  <div class='cursor'>
+    <span class='read' aria-hidden='true'>Go</span>
+  </div>
+  <div class='cursor cursor--text'>
+    <span class='read' aria-hidden='true'>Go</span>
+  </div>
+</section>
+
+<script>
+  //@ts-nocheck
+  const UPDATE = ({ x, y }) => {
+    document.documentElement.style.setProperty('--x', x);
+    document.documentElement.style.setProperty('--y', y);
+  };
+  document.body.addEventListener('pointermove', UPDATE);
+</script>
+
+<style>
+  .am-section {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    grid-template-columns: auto auto;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 8.33vmax;
+    padding: 8.33vmax 0;
+
+    article:nth-of-type(even) {
+      translate: 0 50%;
+    }
+  }
+
+  :is(.cursor, .cursor__text) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* translate: calc((var(--x) * 0.07vmax) - 50%) calc((var(--y) * 0.07vmax) - 50%); */
+    translate: calc((var(--x) * 1px) - 50%) calc((var(--y) * 1px) - 50%);
+    padding: 1.04vmax;
+    border: 0.26vmax solid var(--color);
+    font-size: 1.56vmax;
+    border-radius: 50%;
+    font-weight: bold;
+    aspect-ratio: 1;
+    pointer-events: none;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    --color: hsl(var(--hue) 100% 80%);
+    background: var(--color);
+    mix-blend-mode: difference;
+    color: white;
+  }
+
+  .cursor--text {
+    background: hsl(0 0% 0% / 0.2);
+    mix-blend-mode: normal;
+    color: white;
+    font-weight: 900;
+  }
+
+  .cursor .backdrop {
+    position: absolute;
+    inset: 0;
+  }
+
+  :root:has(article:hover) {
+    --active: 1;
+  }
+
+  .cursor {
+    scale: var(--active, 0);
+    transition: scale 0.2s;
+  }
+
+  article,
+  article * {
+    cursor: none;
+  }
+
+  :root:has(article:nth-of-type(even):hover) {
+    --hue: 210;
+  }
+  :root:has(article:nth-of-type(odd):hover) {
+    --hue: 320;
+  }
+
+  article {
+    position: relative;
+    overflow: hidden;
+    align-self: center;
+    justify-self: center;
+    box-shadow: var(--shadow-5);
+  }
+
+  article:hover {
+    --hover: 1;
+  }
+
+  article:focus-within {
+    --hover: 1;
+    outline: 0.26vmax solid hsl(var(--hue, 10) 100% 80%);
+    outline-offset: 0.26vmax;
+  }
+
+  article:nth-of-type(even) {
+    --hue: 280;
+  }
+
+  .info {
+    position: absolute;
+    bottom: 0;
+    text-align: right;
+    height: 50%;
+    width: 100%;
+    background: linear-gradient(transparent, black);
+    color: white;
+    display: grid;
+    align-content: end;
+    padding: 1.04vmax;
+  }
+
+  article {
+    width: 19.53vmax;
+    aspect-ratio: 3/4;
+  }
+
+  img {
+    scale: calc(1 + (var(--hover) / 5));
+    transition: scale 0.2s;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  article a span:last-of-type {
+    text-transform: uppercase;
+    opacity: 0.8;
+    font-size: 0.91vmax;
+    display: block;
+    text-decoration: none;
+    text-underline: none;
+  }
+
+  article a {
+    font-weight: bold;
+    margin: 0;
+    color: hsl(0 0% 100%);
+    display: inline-block;
+    outline: 0px solid transparent;
+    position: absolute;
+    display: grid;
+    inset: 0;
+    align-content: end;
+    padding: 1.04vmax;
+    font-size: 2.13vmax;
+    background: linear-gradient(transparent 50%, black);
+    text-decoration: none;
+  }
+
+  article a span:first-of-type {
+    position: relative;
+  }
+
+  article a {
+    justify-content: start;
+  }
+  article:nth-of-type(even) a {
+    justify-content: end;
+    text-align: right;
+  }
+
+  article a span:first-of-type:after {
+    content: '';
+    height: 0.26vmax;
+    position: absolute;
+    right: 0;
+    left: 0;
+    background: hsl(0 0% 100%);
+    bottom: 0;
+    scale: var(--hover, 0) 1;
+    transition: scale 0.2s;
+    transform-origin: 0 50%;
+  }
+
+  article:nth-of-type(even) a span:first-of-type:after {
+    transform-origin: 100% 50%;
+  }
+</style>

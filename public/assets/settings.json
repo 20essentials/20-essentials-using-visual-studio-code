@@ -1,0 +1,115 @@
+{
+  "[astro]": {
+    "editor.defaultFormatter": "astro-build.astro-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingComments": "always",
+  "editor.autoClosingQuotes": "always",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.detectIndentation": false,
+  "editor.guides.highlightActiveIndentation": "always",
+  "editor.stickyScroll.enabled": false,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "emmet.includeLanguages": {
+    "css": "css",
+    "javascript": "javascript",
+    "javascriptreact": "javascriptreact",
+    "typescript": "typescript",
+    "typescriptreact": "typescriptreact",
+    "html": "html"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "files.autoSave": "afterDelay",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "powermode.combo.counterEnabled": "hide",
+  "powermode.combo.location": "off",
+  "powermode.enabled": true,
+  "powermode.shake.enabled": false,
+  "prettier.arrowParens": "avoid",
+  "prettier.embeddedLanguageFormatting": "auto",
+  "prettier.endOfLine": "lf",
+  "prettier.jsxSingleQuote": true,
+  "prettier.printWidth": 82,
+  "prettier.singleQuote": true,
+  "prettier.tabWidth": 2,
+  "prettier.trailingComma": "none",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.env.windows": {},
+  "window.zoomLevel": 2,
+  "workbench.colorTheme": "One Dark Darker",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.wrapTabs": true,
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "workbench.startupEditor": "none",
+  "errorLens.enabled": true,
+  "errorLens.messageAlign": "right",
+  "errorLens.fontSize": "12px",
+  "errorLens.fontFamily": "Fira Code, Consolas",
+  "errorLens.fontWeight": "bold",
+  "errorLens.opacity": 1,
+  "errorLens.gutterIconsEnabled": true,
+  "errorLens.gutterIconSize": "auto",
+  "errorLens.severityTextEnabled": false,
+  "errorLens.messageMaxChars": 100,
+  "errorLens.followCursor": "allLines",
+  "errorLens.statusBarMessageEnabled": false,
+  "errorLens.errorForeground": "#ff6b6b",
+  "errorLens.warningForeground": "#f7b731",
+  "errorLens.infoForeground": "#45aaf2",
+  "errorLens.hintForeground": "#20bf6b",
+  "errorLens.warningBackground": "#3d2f0055",
+  "errorLens.errorBackground": "#3d000055",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "json": false,
+    "astro": false,
+    "css": false,
+    "typescript": false,
+    "html": false,
+    "javascript": false,
+    "svg": false,
+    "snippets": false,
+    "javascriptreact": false,
+    "typescriptreact": false,
+    "jade": true
+  },
+  "workbench.iconTheme": "symbols",
+  "workbench.editor.empty.hint": "hidden",
+  "editor.quickSuggestions": {
+    "strings": true,
+    "other": true,
+    "comments": false
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "workbench.editor.enablePreviewFromQuickOpen": true,
+  "[svg]": {
+    "editor.defaultFormatter": "jock.svg"
+  },
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "playwright.reuseBrowser": true,
+  "playwright.pickLocatorCopyToClipboard": true
+}
